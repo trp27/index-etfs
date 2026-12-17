@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:34:54Z",
+  "generated_at": "2026-12-17T14:47:34Z",
   "watchlists": {
     "sp500": {
       "count": 504,
@@ -30,7 +30,7 @@
       "source_url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
     },
     "russell2000": {
-      "count": 1994,
+      "count": 1986,
       "expected_count": 2000,
       "minimum_count": 1800,
       "source": "iwm",
